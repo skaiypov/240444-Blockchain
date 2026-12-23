@@ -25,3 +25,36 @@ Install dependencies
 Compile contracts
 
 `npx hardhat compile`
+
+## Workshop parameters
+
+Student ID: 240444
+
+- n = 44
+- Capacity = 10 + (44 % 6) = 12
+- Unit price = 1 + (44 % 4) = 1
+
+The workshop has 12 seats. Each seat costs 1 credit.
+
+## Contract design
+
+The project has three main parts.
+
+- WorkshopBooking handles credits, bookings and cancellations.
+- Ownable checks who owns the contract.
+- BookingMath calculates the cost of seats and refunds.
+
+There are three accounts for local testing.
+
+- Owner
+- Student A
+- Student B
+
+## Expected results
+
+| Action | Credits A | Seats A | Total booked | Available seats |
+|--------|-----------|---------|--------------|-----------------|
+| Initial state | 0 | 0 | 0 | 12 |
+| Grant 3 credits | 3 | 0 | 0 | 12 |
+| Book 2 seats | 1 | 2 | 2 | 10 |
+| Cancel 1 seat | 2 | 1 | 1 | 11 |
