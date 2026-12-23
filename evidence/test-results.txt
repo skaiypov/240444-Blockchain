@@ -1,0 +1,32 @@
+Warning: SPDX license identifier not provided in source file. Before publishing, consider adding a comment containing "SPDX-License-Identifier: <SPDX-License>" to each source file. Use "SPDX-License-Identifier: UNLICENSED" for non-open-source code. Please see https://spdx.org for more information.
+--> contracts/BookingMath.sol
+
+
+Warning: SPDX license identifier not provided in source file. Before publishing, consider adding a comment containing "SPDX-License-Identifier: <SPDX-License>" to each source file. Use "SPDX-License-Identifier: UNLICENSED" for non-open-source code. Please see https://spdx.org for more information.
+--> contracts/WorkshopBooking.sol
+
+
+Compiled 1 Solidity file successfully (evm target: paris).
+
+
+  WorkshopBooking
+    ✔ T1: Contract starts with correct values
+    ✔ T1: Capacity cannot be zero
+    ✔ T1: Price cannot be zero
+    ✔ T2: Owner can give credits
+    ✔ T3: Student cannot give credits
+    ✔ T3: Cannot give credits to zero address
+    ✔ T3: Cannot give zero credits
+    ✔ T4: Student can book seats
+    ✔ T5: Student can book seats again
+    ✔ T6: Cannot book zero seats
+    ✔ T7: Cannot book without enough credits
+    ✔ T8: Cannot book more than available seats
+    ✔ T9: Student can cancel some seats
+    ✔ T10: Cannot cancel zero seats
+    ✔ T10: Cannot cancel more seats than booked
+    ✔ T10: Student cannot cancel another student's seats
+
+
+  16 passing (1s)
+

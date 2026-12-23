@@ -1,0 +1,42 @@
+
+
+  WorkshopBooking
+    1) T1: Contract starts with correct values
+    ✔ T1: Capacity cannot be zero
+    ✔ T1: Price cannot be zero
+    2) T2: Owner can give credits
+    3) T3: Student cannot give credits
+    4) T3: Cannot give credits to zero address
+    5) T3: Cannot give zero credits
+
+
+  2 passing (815ms)
+  5 failing
+
+  1) WorkshopBooking
+       T1: Contract starts with correct values:
+     TypeError: contract.availableSeats is not a function
+      at Context.<anonymous> (test/WorkshopBooking.js:28:31)
+
+  2) WorkshopBooking
+       T2: Owner can give credits:
+     TypeError: contract.grantCredits is not a function
+      at Context.<anonymous> (test/WorkshopBooking.js:46:31)
+
+  3) WorkshopBooking
+       T3: Student cannot give credits:
+     TypeError: contract.connect(...).grantCredits is not a function
+      at Context.<anonymous> (test/WorkshopBooking.js:55:40)
+
+  4) WorkshopBooking
+       T3: Cannot give credits to zero address:
+     TypeError: contract.grantCredits is not a function
+      at Context.<anonymous> (test/WorkshopBooking.js:64:31)
+
+  5) WorkshopBooking
+       T3: Cannot give zero credits:
+     TypeError: contract.grantCredits is not a function
+      at Context.<anonymous> (test/WorkshopBooking.js:73:31)
+
+
+
