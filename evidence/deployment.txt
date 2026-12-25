@@ -1,0 +1,95 @@
+Warning: SPDX license identifier not provided in source file. Before publishing, consider adding a comment containing "SPDX-License-Identifier: <SPDX-License>" to each source file. Use "SPDX-License-Identifier: UNLICENSED" for non-open-source code. Please see https://spdx.org for more information.
+--> contracts/BookingMath.sol
+
+
+Warning: SPDX license identifier not provided in source file. Before publishing, consider adding a comment containing "SPDX-License-Identifier: <SPDX-License>" to each source file. Use "SPDX-License-Identifier: UNLICENSED" for non-open-source code. Please see https://spdx.org for more information.
+--> contracts/WorkshopBooking.sol
+
+
+Compiled 4 Solidity files successfully (evm target: paris).
+DEPLOYMENT
+Chain ID: 31337
+Contract address: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+Owner: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+Student A: 0x70997970C51812dc3A010C7d01b50e0d17dc79C8
+Student B: 0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC
+Capacity: 12
+Unit price: 1
+Deployment hash: 0x060e4d98ccf873b3e93a28be22142347c467b82bf647b111dd58f1086fe923b5
+Deployment gas: 992689
+Deployment receipt:
+{
+  "_type": "TransactionReceipt",
+  "blockHash": "0x8aecc82f651b4da8d75097426446034750fec14b0c20990d481d90925d1b8a0d",
+  "blockNumber": 1,
+  "contractAddress": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "cumulativeGasUsed": "992689",
+  "from": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "gasPrice": "1875000000",
+  "blobGasUsed": null,
+  "blobGasPrice": null,
+  "gasUsed": "992689",
+  "hash": "0x060e4d98ccf873b3e93a28be22142347c467b82bf647b111dd58f1086fe923b5",
+  "index": 0,
+  "logs": [
+    {
+      "_type": "log",
+      "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "blockHash": "0x8aecc82f651b4da8d75097426446034750fec14b0c20990d481d90925d1b8a0d",
+      "blockNumber": 1,
+      "data": "0x",
+      "index": 0,
+      "topics": [
+        "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+        "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "0x000000000000000000000000f39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+      ],
+      "transactionHash": "0x060e4d98ccf873b3e93a28be22142347c467b82bf647b111dd58f1086fe923b5",
+      "transactionIndex": 0
+    }
+  ],
+  "logsBloom": "0x00000000000000000000000000000000000000000000000000800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000040020000000000000100000800000000000000000000000000000000400000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000000000000000000040000000200000000000000000000000002000000000000000000020000000000000000000000000000000000000000000000000000000000000000000",
+  "status": 1,
+  "to": null
+}
+
+INITIAL STATE
+Credits: 0
+Seats: 0
+Total booked: 0
+Available seats: 12
+
+STEP 1: Grant 3 credits
+Transaction hash: 0x9b03b23dd84d1ebc478beca531f505859d582601bcb34030333e332fd3973970
+Gas used: 48612
+Event: CreditsGranted
+0x70997970C51812dc3A010C7d01b50e0d17dc79C8
+3
+Credits: 3
+Seats: 0
+Total booked: 0
+Available seats: 12
+
+STEP 2: Book 2 seats
+Transaction hash: 0x08fff81daab832f0fa845c91d7e9e6f491c74fd3e81635df63a93eba00b9c775
+Gas used: 78672
+Event: SeatsBooked
+0x70997970C51812dc3A010C7d01b50e0d17dc79C8
+2
+2
+Credits: 1
+Seats: 2
+Total booked: 2
+Available seats: 10
+
+STEP 3: Cancel 1 seat
+Transaction hash: 0x60efaa454441869a0168a2705343c3b3bfb6f779433ea769c537d6aee5173ac8
+Gas used: 42045
+Event: SeatsCancelled
+0x70997970C51812dc3A010C7d01b50e0d17dc79C8
+1
+1
+Credits: 2
+Seats: 1
+Total booked: 1
+Available seats: 11
