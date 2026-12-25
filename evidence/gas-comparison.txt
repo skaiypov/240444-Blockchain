@@ -1,0 +1,25 @@
+WorkshopBooking
+Owner: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+Student A: 0x70997970C51812dc3A010C7d01b50e0d17dc79C8
+Capacity: 12
+Unit price: 1
+Deployment gas: 992689
+Booking gas: 78672
+Deployment hash: 0x060e4d98ccf873b3e93a28be22142347c467b82bf647b111dd58f1086fe923b5
+Booking hash: 0x07c0b385e0a1bcb1b2a94331cb39ad192186beb7d3e3f08b8d5d7969b0abd2ed
+
+WorkshopBookingImmutable
+Owner: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+Student A: 0x70997970C51812dc3A010C7d01b50e0d17dc79C8
+Capacity: 12
+Unit price: 1
+Deployment gas: 989354
+Booking gas: 76572
+Deployment hash: 0x47e9acaf63270fc5dfa3d26a7e85d6fcae61b956269b179cdaca18efc21b5cf3
+Booking hash: 0xb093c07b38b739c345d4cdfc3e2816c3fb03a42171e93455eb5feec07894f5d2
+
+GAS COMPARISON
+Baseline: 78672
+Immutable: 76572
+Absolute difference: 2100
+Percentage change: -2.67%
